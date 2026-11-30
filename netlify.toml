@@ -1,5 +1,3 @@
 [build]
-  command = "npm run build"
-
-[[plugins]]
-  package = "@netlify/plugin-nextjs"
+  command = "echo 'Static JAXMCKOBE site ready'"
+  publish = "dist"
