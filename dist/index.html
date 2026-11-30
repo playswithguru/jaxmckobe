@@ -229,6 +229,8 @@
       background: var(--blue-deep);
       color: var(--white);
       text-align: center;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
       box-shadow: 0 20px 44px rgba(40,95,143,.28);
     }
 
@@ -549,11 +551,12 @@
       }
       .map-center strong { font-size: 1.2rem; line-height: 1.02; }
       .map-center small {
-        margin-top: 7px;
-        font-size: .6rem;
-        line-height: 1.35;
-        letter-spacing: .075em;
-        white-space: nowrap;
+        width: 116px;
+        margin: 6px auto 0;
+        font-size: .58rem;
+        line-height: 1.28;
+        letter-spacing: .065em;
+        white-space: normal;
       }
       .domain {
         position: static;
@@ -654,7 +657,7 @@
             <line x1="300" y1="295" x2="78" y2="443"></line>
           </svg>
           <div class="map-center">
-            <div><strong>Trusted<br>Enterprise Data</strong><small>Governed &amp; connected</small></div>
+            <div><strong>Trusted<br>Enterprise<br>Data</strong><small>Governed &amp;<br>connected</small></div>
           </div>
           <div class="domain customer"><strong>Customer</strong><small>Identity &amp; relationships</small></div>
           <div class="domain product"><strong>Product</strong><small>Content &amp; hierarchy</small></div>
