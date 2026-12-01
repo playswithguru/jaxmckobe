@@ -278,6 +278,157 @@
       text-align: center;
     }
 
+    .domain { animation: domain-signal 6s ease-in-out infinite; }
+    .domain.product { animation-delay: .35s; }
+    .domain.supplier { animation-delay: .7s; }
+    .domain.finance { animation-delay: 1.05s; }
+    .domain.workforce { animation-delay: 1.4s; }
+    .domain.asset { animation-delay: 1.75s; }
+    .map-center { animation: core-breathe 6s ease-in-out infinite; }
+    @keyframes domain-signal {
+      0%, 16%, 100% { border-color: #c9dbea; box-shadow: 0 10px 24px rgba(56,89,118,.09); }
+      7% { border-color: var(--blue); box-shadow: 0 10px 30px rgba(40,95,143,.22); }
+    }
+    @keyframes core-breathe {
+      0%, 100% { box-shadow: 0 20px 44px rgba(40,95,143,.28); }
+      50% { box-shadow: 0 20px 58px rgba(40,95,143,.46); }
+    }
+
+    .data-action {
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: var(--ink);
+      color: var(--white);
+    }
+    .data-action::before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      right: -220px;
+      top: -260px;
+      border: 1px solid rgba(196,225,243,.15);
+      border-radius: 50%;
+    }
+    .action-head {
+      position: relative;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 40px;
+      margin-bottom: 42px;
+    }
+    .action-head .eyebrow { color: #9fc8e6; }
+    .action-head h2 { max-width: 720px; }
+    .action-head > p { max-width: 470px; margin: 0; color: #bdcbd7; }
+    .action-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr .72fr;
+      gap: 18px;
+      align-items: stretch;
+      min-height: 390px;
+      padding: 28px;
+      border: 1px solid rgba(196,225,243,.18);
+      border-radius: 28px;
+      background: linear-gradient(rgba(95,149,197,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(95,149,197,.08) 1px, transparent 1px), rgba(255,255,255,.025);
+      background-size: 44px 44px;
+    }
+    .action-column {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 11px;
+    }
+    .action-label {
+      margin: 0 0 4px;
+      color: #91b9d8;
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .source-chip, .outcome-card {
+      padding: 14px 16px;
+      border: 1px solid rgba(196,225,243,.2);
+      border-radius: 13px;
+      background: rgba(255,255,255,.07);
+      color: #dfeaf2;
+      font-size: .86rem;
+    }
+    .source-chip { animation: source-flow 8s ease-in-out infinite; }
+    .source-chip:nth-child(3) { animation-delay: .35s; }
+    .source-chip:nth-child(4) { animation-delay: .7s; }
+    .source-chip:nth-child(5) { animation-delay: 1.05s; }
+    .source-chip:nth-child(6) { animation-delay: 1.4s; }
+    .source-chip:nth-child(7) { animation-delay: 1.75s; }
+    .action-core {
+      position: relative;
+      display: grid;
+      align-content: center;
+      min-height: 320px;
+      padding: 28px;
+      border: 1px solid rgba(196,225,243,.35);
+      border-radius: 24px;
+      background: linear-gradient(145deg, #2d6b9d, #234f75);
+      box-shadow: 0 24px 55px rgba(0,0,0,.25);
+      overflow: hidden;
+    }
+    .action-core::before, .action-core::after {
+      content: "";
+      position: absolute;
+      border: 1px solid rgba(255,255,255,.13);
+      border-radius: 50%;
+      animation: core-orbit 7s linear infinite;
+    }
+    .action-core::before { width: 230px; height: 230px; right: -100px; top: -110px; }
+    .action-core::after { width: 170px; height: 170px; left: -90px; bottom: -90px; animation-direction: reverse; }
+    .action-core h3 { position: relative; margin: 0 0 10px; font-family: Georgia, "Times New Roman", serif; font-size: 2rem; font-weight: 500; line-height: 1.08; }
+    .action-core > p { position: relative; margin: 0 0 22px; color: #d6e7f3; font-size: .88rem; }
+    .control-stack { position: relative; display: flex; flex-wrap: wrap; gap: 7px; }
+    .control-stack span { padding: 6px 9px; border: 1px solid rgba(255,255,255,.22); border-radius: 999px; color: #eef7fc; font-size: .68rem; }
+    .outcome-card { animation: outcome-reveal 8s ease-in-out infinite; }
+    .outcome-card:nth-child(3) { animation-delay: .45s; }
+    .outcome-card:nth-child(4) { animation-delay: .9s; }
+    .outcome-card:nth-child(5) { animation-delay: 1.35s; }
+    .outcome-card strong { display: block; color: var(--white); font-size: .96rem; }
+    .outcome-card small { color: #aebfcd; }
+    .finish-node {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      padding: 20px;
+      border-radius: 22px;
+      background: rgba(255,255,255,.95);
+      color: var(--ink);
+      text-align: center;
+    }
+    .finish-node svg { width: 94px; height: auto; }
+    .finish-node strong { font-family: Georgia, "Times New Roman", serif; font-size: 1.36rem; line-height: 1.1; }
+    .finish-node span { color: var(--blue-deep); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .flow-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .flow-lines path { fill: none; stroke: rgba(159,200,230,.35); stroke-width: 1.4; stroke-dasharray: 5 8; }
+    .flow-lines circle { fill: #bfe4fb; filter: drop-shadow(0 0 5px #6db1e2); }
+    .flow-lines .dot-1 { animation: travel-one 8s linear infinite; }
+    .flow-lines .dot-2 { animation: travel-two 8s linear infinite 2.1s; }
+    .flow-lines .dot-3 { animation: travel-three 8s linear infinite 4.2s; }
+    .action-controls { display: flex; justify-content: flex-end; margin-top: 18px; }
+    .motion-toggle { padding: 8px 13px; border: 1px solid rgba(196,225,243,.25); border-radius: 999px; background: transparent; color: #bcd5e7; font: inherit; font-size: .75rem; cursor: pointer; }
+    .data-action.is-paused *, .data-action.is-paused *::before, .data-action.is-paused *::after { animation-play-state: paused !important; }
+    @keyframes source-flow { 0%, 22%, 100% { transform: translateX(0); border-color: rgba(196,225,243,.2); } 10% { transform: translateX(5px); border-color: #72acd5; background: rgba(95,149,197,.18); } }
+    @keyframes outcome-reveal { 0%, 38%, 100% { transform: translateY(0); border-color: rgba(196,225,243,.2); } 25% { transform: translateY(-4px); border-color: #72acd5; background: rgba(95,149,197,.18); } }
+    @keyframes core-orbit { to { transform: rotate(360deg); } }
+    @keyframes travel-one { 0% { cx: 22%; cy: 34%; opacity: 0; } 10% { opacity: 1; } 45% { cx: 48%; cy: 50%; } 80% { cx: 75%; cy: 42%; opacity: 1; } 100% { cx: 94%; cy: 50%; opacity: 0; } }
+    @keyframes travel-two { 0% { cx: 20%; cy: 51%; opacity: 0; } 10% { opacity: 1; } 45% { cx: 48%; cy: 50%; } 80% { cx: 74%; cy: 58%; opacity: 1; } 100% { cx: 94%; cy: 50%; opacity: 0; } }
+    @keyframes travel-three { 0% { cx: 21%; cy: 68%; opacity: 0; } 10% { opacity: 1; } 45% { cx: 48%; cy: 50%; } 80% { cx: 74%; cy: 50%; opacity: 1; } 100% { cx: 94%; cy: 50%; opacity: 0; } }
+
     .proof {
       border-block: 1px solid var(--line);
       background: var(--white);
@@ -589,6 +740,9 @@
       .experience-aside { order: -1; }
       .global-copy { padding: 46px; }
       .section-head { grid-template-columns: 1fr; gap: 20px; }
+      .action-head { align-items: flex-start; flex-direction: column; gap: 18px; }
+      .action-stage { grid-template-columns: .8fr 1.1fr 1fr; }
+      .finish-node { grid-column: 1 / -1; min-height: 150px; flex-direction: row; }
     }
 
     @media (max-width: 780px) {
@@ -690,6 +844,12 @@
         font-size: .7rem;
         line-height: 1.45;
       }
+      .domain, .map-center { animation: none; }
+      .action-stage { grid-template-columns: 1fr; padding: 18px; }
+      .action-column, .finish-node { grid-column: 1; }
+      .action-core { min-height: 290px; }
+      .finish-node { flex-direction: column; min-height: 220px; }
+      .flow-lines { display: none; }
       .proof-grid, .challenge-grid, .method-grid, .global-panel, .footer-grid { grid-template-columns: 1fr; }
       .proof-item { padding: 18px 0; border-right: 0; border-bottom: 1px solid var(--line); }
       .proof-item:last-child { border-bottom: 0; }
@@ -807,6 +967,69 @@
         <div class="proof-item"><strong>USA + Africa</strong><span>Global perspective, boutique focus</span></div>
       </div>
     </div>
+
+    <section class="data-action" id="data-in-action">
+      <div class="wrap">
+        <div class="action-head">
+          <div>
+            <p class="eyebrow">Enterprise data in action</p>
+            <h2>From disconnected signals to decisive action.</h2>
+          </div>
+          <p>Trusted data does more than organize information. It shortens the distance between a business question and a confident decision.</p>
+        </div>
+
+        <div class="action-stage" aria-label="Animated flow from fragmented enterprise data through a trusted data foundation to measurable business outcomes">
+          <svg class="flow-lines" viewBox="0 0 1000 390" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M185 132 C275 132 305 195 415 195 S615 155 760 165 S875 195 950 195"></path>
+            <path d="M175 198 C285 198 315 195 415 195 S620 230 760 225 S875 195 950 195"></path>
+            <path d="M185 265 C275 265 305 195 415 195 S615 195 760 195 S875 195 950 195"></path>
+            <circle class="dot-1" r="5" cx="220" cy="132"></circle>
+            <circle class="dot-2" r="5" cx="200" cy="198"></circle>
+            <circle class="dot-3" r="5" cx="210" cy="265"></circle>
+          </svg>
+
+          <div class="action-column">
+            <p class="action-label">Fragmented signals</p>
+            <div class="source-chip">Customer activity</div>
+            <div class="source-chip">Product content</div>
+            <div class="source-chip">Supplier performance</div>
+            <div class="source-chip">Financial controls</div>
+            <div class="source-chip">Asset &amp; workforce data</div>
+            <div class="source-chip">Operational systems</div>
+          </div>
+
+          <div class="action-core">
+            <p class="action-label">Trusted operating foundation</p>
+            <h3>Unified, governed and ready to move.</h3>
+            <p>Meaning, ownership and controls travel with the data—not behind it.</p>
+            <div class="control-stack" aria-label="Data foundation capabilities">
+              <span>Identity</span><span>Quality</span><span>Metadata</span><span>Lineage</span><span>Governance</span><span>Integration</span>
+            </div>
+          </div>
+
+          <div class="action-column">
+            <p class="action-label">Business advantage</p>
+            <div class="outcome-card"><strong>Faster decisions</strong><small>One trusted view</small></div>
+            <div class="outcome-card"><strong>Lower risk</strong><small>Traceable controls</small></div>
+            <div class="outcome-card"><strong>AI readiness</strong><small>Reliable inputs</small></div>
+            <div class="outcome-card"><strong>Growth at scale</strong><small>Reusable foundations</small></div>
+          </div>
+
+          <div class="finish-node">
+            <svg viewBox="0 0 120 100" role="img" aria-label="Finish-line flag">
+              <path d="M22 10v80" stroke="#285f8f" stroke-width="4" stroke-linecap="round"></path>
+              <g transform="translate(24 12)">
+                <path d="M0 0h72v48H0z" fill="#fff" stroke="#285f8f" stroke-width="2"></path>
+                <path d="M0 0h18v12H0zm36 0h18v12H36zM18 12h18v12H18zm36 0h18v12H54zM0 24h18v12H0zm36 0h18v12H36zM18 36h18v12H18zm36 0h18v12H54z" fill="#285f8f"></path>
+              </g>
+            </svg>
+            <strong>Getting Customers Across the Finish Line.</strong>
+            <span>Measurable outcomes</span>
+          </div>
+        </div>
+        <div class="action-controls"><button class="motion-toggle" type="button" aria-pressed="false">Pause animation</button></div>
+      </div>
+    </section>
 
     <section id="capabilities">
       <div class="wrap">
@@ -1041,7 +1264,24 @@
         if (window.innerWidth > 1050 && body.classList.contains('menu-open')) closeMenu(false);
       });
     })();
+
+    (() => {
+      const section = document.querySelector('.data-action');
+      const button = document.querySelector('.motion-toggle');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reducedMotion) {
+        section.classList.add('is-paused');
+        button.textContent = 'Play animation';
+        button.setAttribute('aria-pressed', 'true');
+      }
+      button.addEventListener('click', () => {
+        const paused = section.classList.toggle('is-paused');
+        button.textContent = paused ? 'Play animation' : 'Pause animation';
+        button.setAttribute('aria-pressed', String(paused));
+      });
+    })();
   </script>
 
 </body>
 </html>
+
