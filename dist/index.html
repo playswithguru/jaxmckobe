@@ -659,6 +659,24 @@
     footer a { color: #dcebf8; text-decoration: none; }
     .footer-bottom { display: flex; justify-content: space-between; gap: 24px; margin-top: 42px; padding-top: 22px; border-top: 1px solid #293746; color: #8796a4; font-size: .77rem; }
 
+    /* The French hero needs a denser desktop rhythm because its headline and
+       supporting copy are naturally longer than the English equivalents. */
+    @media (min-width: 1051px) {
+      html[lang="fr"] .hero { padding: 50px 0 40px; }
+      html[lang="fr"] .hero h1 {
+        font-size: clamp(3rem, 4.2vw, 4.25rem);
+        line-height: .95;
+      }
+      html[lang="fr"] .hero-copy > p:not(.eyebrow) {
+        margin-top: 18px;
+        font-size: 1.04rem;
+        line-height: 1.52;
+      }
+      html[lang="fr"] .hero-actions { margin-top: 20px; }
+      html[lang="fr"] .hero-note { margin-top: 22px; padding-top: 15px; }
+      html[lang="fr"] .trust-map { min-height: 500px; }
+    }
+
     @media (max-width: 1050px) {
       .nav-links > a:not(.button) { display: none; }
       .nav-links { gap: 10px; }
